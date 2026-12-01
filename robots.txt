@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roque06.github.io/kodexa/sitemap.xml
