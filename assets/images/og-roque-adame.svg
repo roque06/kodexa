@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Roque Adame — QA Automation Engineer</title>
+  <desc id="desc">A dark navy portfolio preview with the initials RA and the specializations Playwright, Appium, and full-stack web.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#4c7dff"/>
+      <stop offset="1" stop-color="#245be8"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity=".035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0c1b33"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect x="0" y="0" width="14" height="630" fill="url(#accent)"/>
+  <circle cx="1050" cy="310" r="225" fill="none" stroke="#ffffff" stroke-opacity=".06" stroke-width="1"/>
+  <circle cx="1050" cy="310" r="175" fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1"/>
+  <circle cx="1050" cy="310" r="125" fill="none" stroke="#ffffff" stroke-opacity=".05" stroke-width="1"/>
+  <rect x="84" y="74" width="64" height="64" rx="12" fill="#ffffff"/>
+  <text x="116" y="116" text-anchor="middle" fill="#0c1b33" font-family="Manrope, Arial, sans-serif" font-size="21" font-weight="800" letter-spacing="-1">RA</text>
+  <text x="170" y="111" fill="#dce7fb" font-family="DM Sans, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2.5">ROQUE ADAME</text>
+  <rect x="84" y="195" width="42" height="3" rx="1.5" fill="#5d89ff"/>
+  <text x="84" y="248" fill="#a9b9d2" font-family="DM Sans, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3">QA AUTOMATION ENGINEER</text>
+  <text x="80" y="330" fill="#ffffff" font-family="Manrope, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-3">Reliable software.</text>
+  <text x="80" y="405" fill="#ffffff" font-family="Manrope, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-3">Clear evidence.</text>
+  <text x="84" y="475" fill="#c4d0e1" font-family="DM Sans, Arial, sans-serif" font-size="24" font-weight="500">Playwright  ·  Appium  ·  Full-Stack Web</text>
+  <rect x="84" y="535" width="1032" height="1" fill="#ffffff" fill-opacity=".17"/>
+  <text x="84" y="577" fill="#9eafc8" font-family="DM Sans, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="1.5">QUALITY ENGINEERING  /  PRODUCT DEVELOPMENT  /  AUTOMATION</text>
+</svg>

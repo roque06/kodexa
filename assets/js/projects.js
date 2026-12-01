@@ -6,6 +6,8 @@
       card: { en: "A bilingual vehicle catalog and administrative experience for a car dealership.", es: "Catálogo de vehículos bilingüe y experiencia administrativa para un concesionario." },
       summary: { en: "A bilingual dealership application that brings vehicle discovery, inventory administration, and customer inquiries together.", es: "Una aplicación bilingüe que reúne la búsqueda de vehículos, la administración del inventario y las consultas de clientes." },
       overview: { en: "LCA Auto Sale is a bilingual dealership website built around a public vehicle catalog and an administrative inventory workflow.", es: "LCA Auto Sale es un sitio bilingüe para concesionarios, construido alrededor de un catálogo público y un flujo administrativo de inventario." },
+      role: { en: "Designed, built, and deployed the bilingual Next.js application, including the public catalog, administrative workflows, and automated browser checks.", es: "Diseñé, desarrollé y publiqué la aplicación bilingüe con Next.js, incluido el catálogo público, los flujos administrativos y las pruebas automatizadas de navegador." },
+      architecture: { en: "Next.js and React deliver the public catalog and protected administrative experience. Supabase and PostgreSQL support inventory data, with role-based access and database policies.", es: "Next.js y React ofrecen el catálogo público y la experiencia administrativa protegida. Supabase y PostgreSQL gestionan el inventario, con acceso por roles y políticas de base de datos." },
       problem: { en: "Dealership information needs to be easy to browse in two languages while inventory and vehicle photos remain manageable for the business.", es: "La información del concesionario debe ser fácil de consultar en dos idiomas y permitir que el negocio gestione vehículos y fotografías." },
       solution: { en: "The application pairs searchable vehicle listings and detail pages with authenticated inventory tools, image management, and a customer inquiry path.", es: "La aplicación combina listados de vehículos con búsqueda y páginas de detalle, herramientas de inventario con autenticación, gestión de imágenes y un canal de consultas." },
       capabilities: {
@@ -14,13 +16,14 @@
       },
       value: { en: "A single application supports customer discovery in both languages while giving administrators a controlled way to maintain vehicle listings and photos.", es: "Una sola aplicación facilita la búsqueda para clientes en ambos idiomas y ofrece a los administradores una forma controlada de mantener vehículos y fotografías." },
       context: { en: "Public demonstration data is labeled as sample inventory and does not represent real offers.", es: "Los datos de demostración públicos se identifican como inventario de muestra y no representan ofertas reales." },
+      demoNotice: { en: "Demo data: vehicle listings and prices are samples, not real inventory or offers.", es: "Datos de demostración: los vehículos y precios son ejemplos; no representan inventario ni ofertas reales." },
       stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Playwright", "Vercel"],
       links: [{ label: "demo", href: "https://lca-auto-sale.vercel.app/en" }],
-      image: {
+      gallery: [{
         src: "../assets/images/projects/lca-auto-sale/lca-auto-sale-home.jpg",
         alt: { en: "LCA Auto Sale bilingual public homepage with vehicle search. The page identifies vehicle listings as sample data.", es: "Página pública bilingüe de LCA Auto Sale con búsqueda de vehículos. El sitio identifica los listados como datos de muestra." },
         caption: { en: "Public demonstration. Vehicle listings are explicitly labeled as sample data.", es: "Demostración pública. Los listados de vehículos se identifican como datos de muestra." }
-      },
+      }],
       evidence: { en: "Original screenshot captured from the public demonstration. Vehicle listings are labeled as sample data.", es: "Captura original de la demostración pública. Los listados de vehículos se identifican como datos de muestra." }
     },
     {
@@ -29,6 +32,8 @@
       card: { en: "A multiproject QA platform for preparing, running, and promoting automated tests.", es: "Plataforma QA multiproyecto para preparar, ejecutar y promover pruebas automatizadas." },
       summary: { en: "A multiproject QA environment connecting scenario preparation, browser and mobile execution, and structured evidence.", es: "Entorno QA multiproyecto que conecta preparación de escenarios, ejecución web y móvil y evidencia estructurada." },
       overview: { en: "QA Lab is a multiproject test automation platform for organizing scenarios and coordinating web and mobile test execution.", es: "QA Lab es una plataforma multiproyecto de automatización de pruebas para organizar escenarios y coordinar ejecuciones web y móviles." },
+      role: { en: "Contributed to scenario preparation, record and replay workflows, automated execution, and test evidence across web and mobile projects.", es: "Contribuí a la preparación de escenarios, los flujos de grabación y repetición, la ejecución automatizada y la evidencia de pruebas en proyectos web y móviles." },
+      architecture: { en: "A TypeScript and Node.js platform organizes projects and scenarios, then coordinates Playwright and Appium runs with integrations for Jira and TestRail.", es: "Una plataforma con TypeScript y Node.js organiza proyectos y escenarios, y coordina ejecuciones con Playwright y Appium e integraciones con Jira y TestRail." },
       problem: { en: "Test work can become fragmented across capture, scenario preparation, execution, and evidence. Teams need a more traceable path from observed behavior to repeatable checks.", es: "El trabajo de pruebas puede dispersarse entre captura, preparación de escenarios, ejecución y evidencia. Los equipos necesitan un camino trazable desde el comportamiento observado hasta las validaciones repetibles." },
       solution: { en: "QA Lab connects recording and capture, scenario preparation, discovery and replay, specification generation, execution, and QA integrations in one workflow.", es: "QA Lab conecta grabación y captura, preparación de escenarios, descubrimiento y repetición, generación de especificaciones, ejecución e integraciones QA en un solo flujo." },
       capabilities: {
@@ -45,6 +50,8 @@
       card: { en: "Configurable workflow execution with operational monitoring and status visibility.", es: "Ejecución configurable de flujos con monitoreo operativo y visibilidad de estados." },
       summary: { en: "A confidential enterprise automation system focused on configurable execution, monitoring, and database integration.", es: "Sistema empresarial confidencial enfocado en ejecución configurable, monitoreo e integración con bases de datos." },
       overview: { en: "An enterprise automation system developed for a Confidential Financial Institution, described here at a high level to protect internal information.", es: "Sistema empresarial de automatización desarrollado para una Institución Financiera Confidencial, descrito aquí a alto nivel para proteger información interna." },
+      role: { en: "Developed high-level workflow automation and execution monitoring for a Confidential Financial Institution. Internal process details are intentionally withheld.", es: "Desarrollé automatización de flujos y monitoreo de ejecución para una Institución Financiera Confidencial. Los detalles internos del proceso se omiten intencionalmente." },
+      architecture: { en: "A Node.js and Express orchestration layer coordinates browser automation and SQL-backed execution status. Internal endpoints, schemas, and operating rules are not disclosed.", es: "Una capa de orquestación con Node.js y Express coordina la automatización del navegador y los estados respaldados por SQL. No se divulgan direcciones internas, esquemas ni reglas operativas." },
       problem: { en: "Operational workflows benefit from consistent execution and clear visibility into current status and activity.", es: "Los flujos operativos se benefician de ejecuciones consistentes y visibilidad clara de su estado y actividad." },
       solution: { en: "A Node.js and Express application coordinates configurable workflows, browser automation, execution monitoring, logging, status tracking, and database integration.", es: "Una aplicación con Node.js y Express coordina flujos configurables, automatización de navegador, monitoreo de ejecuciones, registros, seguimiento de estados e integración con bases de datos." },
       capabilities: {
@@ -61,6 +68,8 @@
       card: { en: "An orchestration and execution component within the broader QA Lab platform.", es: "Componente de orquestación y ejecución dentro de la plataforma QA Lab." },
       summary: { en: "An execution engine that coordinates discovery, specification generation, Playwright runs, and test evidence.", es: "Motor de ejecución que coordina descubrimiento, generación de especificaciones, pruebas con Playwright y evidencia." },
       overview: { en: "MCP Automation Runner is an execution and orchestration component of the broader QA Lab platform, with a focused responsibility for automation jobs and their evidence.", es: "MCP Automation Runner es un componente de ejecución y orquestación de la plataforma QA Lab, enfocado en trabajos de automatización y su evidencia." },
+      role: { en: "Worked on QA Lab’s orchestration component, connecting discovery, generated specifications, Playwright jobs, logs, and reviewable evidence.", es: "Trabajé en el componente de orquestación de QA Lab, que conecta descubrimiento, especificaciones generadas, trabajos de Playwright, registros y evidencia revisable." },
+      architecture: { en: "MCP exposes and coordinates automation tasks for the broader QA Lab workflow. The runner owns job tracking and execution evidence; it is not a separate standalone platform.", es: "MCP expone y coordina tareas de automatización del flujo general de QA Lab. El motor gestiona trabajos y evidencia de ejecución; no es una plataforma independiente." },
       problem: { en: "Automation workflows need a consistent bridge between discovered behavior, generated specifications, execution jobs, and reviewable results.", es: "Los flujos de automatización necesitan conectar de forma consistente el comportamiento descubierto, las especificaciones generadas, los trabajos de ejecución y los resultados revisables." },
       solution: { en: "The runner coordinates discovery workflows, specification generation, Playwright execution, job tracking, logs, and evidence within the QA Lab ecosystem.", es: "El motor coordina flujos de descubrimiento, generación de especificaciones, ejecución de Playwright, seguimiento de trabajos, registros y evidencia dentro del ecosistema QA Lab." },
       capabilities: {
@@ -77,6 +86,8 @@
       card: { en: "A Java desktop application for recording toner receipts, deliveries, and stock quantities.", es: "Aplicación de escritorio Java para registrar recepciones, entregas y cantidades de tóner." },
       summary: { en: "A Java Swing desktop tool for tracking toner models, inventory receipts, and deliveries in tabular records.", es: "Herramienta de escritorio Java Swing para registrar modelos de tóner, recepciones y entregas en tablas." },
       overview: { en: "A Java Swing desktop application for recording toner inventory movements and maintaining a clear view of available quantities.", es: "Aplicación de escritorio Java Swing para registrar movimientos de inventario de tóner y mantener una vista clara de las cantidades disponibles." },
+      role: { en: "Built desktop workflows for toner receipts and deliveries, model selection, and a clear record of stock quantities.", es: "Desarrollé flujos de escritorio para recibir y entregar tóner, seleccionar modelos y mantener un registro claro de existencias." },
+      architecture: { en: "A Java Swing desktop interface connects the toner receipt, delivery, and stock records to a MySQL data store.", es: "Una interfaz de escritorio Java Swing conecta los registros de recepción, entrega y existencias de tóner con una base de datos MySQL." },
       problem: { en: "Toner supplies require a straightforward record of received stock, deliveries, models, and current quantities.", es: "Los suministros de tóner requieren un registro sencillo de existencias recibidas, entregas, modelos y cantidades actuales." },
       solution: { en: "The desktop application provides receipt and delivery workflows, toner model selection, quantity tracking, and tabular records backed by MySQL.", es: "La aplicación de escritorio ofrece flujos de recepción y entrega, selección de modelos de tóner, seguimiento de cantidades y registros tabulares con MySQL." },
       capabilities: {
@@ -86,7 +97,57 @@
       value: { en: "Keeps toner stock movements and quantities organized in a purpose-built desktop workflow.", es: "Organiza los movimientos y cantidades de tóner en un flujo de escritorio diseñado para esa tarea." },
       context: { en: "This is a toner inventory application and is separate from the vehicle inventory in LCA Auto Sale.", es: "Esta aplicación gestiona tóner y es independiente del inventario de vehículos de LCA Auto Sale." },
       stack: ["Java", "Java Swing", "MySQL"],
-      links: [{ label: "repository", href: "https://github.com/roque06/inventario" }], evidence: false
+      links: [], evidence: false
+    },
+    {
+      id: "carwash-management", number: "06", category: { en: "OPERATIONS & POINT OF SALE", es: "OPERACIONES Y PUNTO DE VENTA" },
+      title: { en: "Car Wash Operations & Point of Sale System", es: "Sistema de Operaciones y Punto de Venta para Car Wash" },
+      card: { en: "A car wash workflow for service orders, wash assignments, status tracking, and checkout.", es: "Flujo de car wash para órdenes de servicio, asignación de lavadores, seguimiento y cobro." },
+      summary: { en: "A car wash operations system connecting service orders and their progress with an integrated point of sale for services and add-on products.", es: "Sistema de operaciones para car wash que conecta las órdenes y su progreso con un punto de venta integrado para servicios y productos adicionales." },
+      overview: { en: "A web application for tracking a vehicle wash from intake through assignment, service progress, readiness, and customer checkout.", es: "Aplicación web para seguir el lavado de un vehículo desde su recepción hasta la asignación, el progreso del servicio, su preparación y el cobro al cliente." },
+      role: { en: "Built the operational workflows for vehicle intake, service orders, washer assignments, state transitions, point-of-sale checkout, and payment records.", es: "Desarrollé los flujos operativos de recepción de vehículos, órdenes de servicio, asignación de lavadores, transiciones de estado, cobro en punto de venta y registro de pagos." },
+      architecture: { en: "A React and Vite interface connects to an Express API that enforces order states, service price snapshots, and assignment history.", es: "Una interfaz con React y Vite se conecta a una API Express que aplica los estados de las órdenes, conserva los precios del servicio y mantiene el historial de asignaciones." },
+      problem: { en: "Car wash teams need to know which vehicles are waiting, in service, ready, or delivered, while keeping the checkout amount and add-on sales connected to the order.", es: "El equipo necesita saber qué vehículos esperan, están en servicio, listos o entregados, y mantener el cobro y los productos adicionales vinculados a la orden." },
+      solution: { en: "The system tracks a defined order lifecycle, assigns washers, and brings ready-to-charge service orders into a POS screen where staff can add products and record payments.", es: "El sistema sigue un ciclo de vida definido, asigna lavadores y presenta en caja las órdenes listas para cobrar, donde se pueden agregar productos y registrar pagos." },
+      capabilities: {
+        en: ["Vehicle and service order intake", "Washer assignment and history", "Order lifecycle tracking", "Ready-order checkout", "Add-on product sales", "Payment and ticket workflow"],
+        es: ["Recepción de vehículos y órdenes de servicio", "Asignación e historial de lavadores", "Seguimiento del ciclo de vida de la orden", "Cobro de órdenes listas", "Venta de productos adicionales", "Flujo de pagos y tickets"]
+      },
+      value: { en: "Connects the service floor and checkout through one operational order, helping staff track work and charge for completed services consistently.", es: "Conecta el área de servicio y la caja mediante una sola orden operativa, facilitando el seguimiento del trabajo y el cobro consistente de los servicios completados." },
+      context: { en: "The screenshot shows a user-provided application view with a sample opening cash amount. Customer and vehicle identifiers are not shown.", es: "La captura muestra una vista de la aplicación compartida por el usuario con un monto de apertura de caja de muestra. No aparecen datos de clientes ni placas." },
+      stack: ["React", "Vite", "Express", "Node.js"], links: [],
+      gallery: [{
+        src: "../assets/images/projects/carwash-management/carwash-pos.png",
+        width: 1311, height: 704,
+        alt: { en: "Car wash point-of-sale screen with order search, optional products, payment entry, and an opening cash balance.", es: "Pantalla de punto de venta para car wash con búsqueda de órdenes, productos opcionales, registro de pagos y monto de apertura de caja." },
+        caption: { en: "Car wash checkout: find a service order, add products, and record payment. The opening amount is sample data.", es: "Caja del car wash: buscar una orden de servicio, agregar productos y registrar el pago. El monto de apertura es un dato de muestra." }
+      }],
+      evidence: { en: "Original application screenshot supplied in the project conversation. The opening amount is identified as sample data.", es: "Captura original de la aplicación compartida en la conversación del proyecto. El monto de apertura se identifica como dato de muestra." }
+    },
+    {
+      id: "punto-venta-rd", number: "07", category: { en: "RETAIL & POINT OF SALE", es: "VENTAS Y PUNTO DE VENTA" },
+      title: { en: "POS RD — Point of Sale & Business Management", es: "POS RD — Punto de Venta y Gestión Comercial" },
+      card: { en: "A Dominican Republic retail POS with product sales, inventory, cash management, and tax-document workflows.", es: "Punto de venta para comercios en República Dominicana con ventas, inventario, caja y flujos de documentos fiscales." },
+      summary: { en: "A retail point of sale and business management application with product checkout, inventory, customers, cash operations, reporting, and DGII-oriented invoicing workflows.", es: "Aplicación de punto de venta y gestión comercial con cobro de productos, inventario, clientes, operaciones de caja, reportes y flujos de facturación orientados a la DGII." },
+      overview: { en: "POS RD is a web-based sales and operations system designed around retail checkout and the day-to-day workflows of a Dominican business.", es: "POS RD es un sistema web de ventas y operaciones diseñado alrededor del cobro minorista y los flujos cotidianos de un comercio dominicano." },
+      role: { en: "Built the retail checkout and supporting business workflows for products, customers, invoices, inventory, cash sessions, and operational reporting.", es: "Desarrollé el cobro minorista y los flujos comerciales asociados a productos, clientes, facturas, inventario, turnos de caja e informes operativos." },
+      architecture: { en: "A React and TypeScript frontend connects to a NestJS API and PostgreSQL database, with JWT authentication and modular business services.", es: "Un frontend con React y TypeScript se conecta a una API NestJS y una base de datos PostgreSQL, con autenticación JWT y servicios comerciales modulares." },
+      problem: { en: "Retail operations need one place to build a sale, manage stock and customer records, issue invoices, and review cash and business activity.", es: "Las operaciones minoristas necesitan un solo lugar para registrar ventas, administrar existencias y clientes, emitir facturas y revisar la caja y la actividad comercial." },
+      solution: { en: "The application combines product search and cart checkout with inventory, customer, invoice, cash-session, reporting, and fiscal document workflows.", es: "La aplicación combina búsqueda de productos y cobro de carritos con flujos de inventario, clientes, facturas, turnos de caja, reportes y documentos fiscales." },
+      capabilities: {
+        en: ["Product search and retail checkout", "Inventory and stock movement management", "Customer and invoice workflows", "Cash register and shift management", "Sales and financial reporting", "DGII-oriented tax document workflows"],
+        es: ["Búsqueda de productos y cobro minorista", "Gestión de inventario y movimientos de existencias", "Flujos de clientes y facturación", "Gestión de caja y turnos", "Reportes de ventas y finanzas", "Flujos de documentos fiscales orientados a la DGII"]
+      },
+      value: { en: "Brings the retail sale and its supporting stock, customer, cash, and reporting workflows into one application built for Dominican business operations.", es: "Reúne la venta minorista y sus flujos de inventario, clientes, caja y reportes en una aplicación pensada para las operaciones comerciales dominicanas." },
+      context: { en: "The gallery uses product-checkout screenshots with sample products and a generic consumer account. Business finance figures and personal customer data are excluded.", es: "La galería usa capturas de cobro con productos de muestra y una cuenta genérica de consumidor. Se excluyen cifras financieras del negocio y datos personales de clientes." },
+      stack: ["React", "TypeScript", "Vite", "NestJS", "PostgreSQL", "TypeORM"], links: [],
+      gallery: [{
+        src: "../assets/images/projects/punto-venta-rd/pos-checkout.png",
+        width: 2554, height: 1306,
+        alt: { en: "POS RD checkout with a sample product catalog, a consumer-final cart, and an order total.", es: "Pantalla de cobro de POS RD con catálogo de productos de muestra, carrito de consumidor final y total de la orden." },
+        caption: { en: "Retail checkout with sample products and a generic consumer account.", es: "Cobro minorista con productos de muestra y una cuenta genérica de consumidor." }
+      }],
+      evidence: { en: "Original point-of-sale screenshot. Product data is from a demonstration catalog; financial dashboard figures are not included.", es: "Captura original del punto de venta. Los productos pertenecen a un catálogo de demostración; no se incluyen cifras del panel financiero." }
     }
   ];
 
@@ -110,11 +171,20 @@
       link.href = directory ? `${project.id}.html` : `projects/${project.id}.html`;
       link.setAttribute("aria-label", `${project.title[lang]} — ${project.card[lang]}`);
       const top = node("div", "project-card-top");
-      top.append(node("span", "project-kind", `${project.number} / ${project.category[lang]}`), node("span", "project-arrow", "↗"));
+      top.append(node("span", "project-kind", project.category[lang]));
       const title = node("h3", "", project.title[lang]);
       const description = node("p", "", project.card[lang]);
       const stack = node("div", "project-stack");
       project.stack.slice(0, 4).forEach((item) => stack.append(node("span", "", item)));
+      if (project.gallery?.[0]) {
+        const thumbnail = document.createElement("img");
+        thumbnail.className = "project-card-image";
+        thumbnail.src = project.gallery[0].src;
+        thumbnail.alt = project.gallery[0].alt[lang];
+        thumbnail.loading = "lazy";
+        thumbnail.decoding = "async";
+        link.append(thumbnail);
+      }
       link.append(top, title, description, stack);
       list.append(link);
     });
@@ -123,7 +193,6 @@
       if (oldLink) oldLink.remove();
       const all = node("a", "projects-all", window.portfolioCopy[lang]["projects.all"]);
       all.href = "projects/index.html";
-      all.append(node("span", "", "↗"));
       list.insertAdjacentElement("afterend", all);
     }
   }
@@ -169,32 +238,85 @@
     hero.append(inner);
 
     const content = node("section", "project-detail");
-    if (project.image) {
-      const figure = node("figure", "container project-image");
-      const image = document.createElement("img");
-      image.src = project.image.src;
-      image.alt = project.image.alt[lang];
-      image.width = 1440;
-      image.height = 900;
-      image.loading = "lazy";
-      image.decoding = "async";
-      figure.append(image, node("figcaption", "", project.image.caption[lang]));
-      content.append(figure);
+    if (project.demoNotice) {
+      const notice = node("p", "container demo-disclaimer", project.demoNotice[lang]);
+      notice.setAttribute("role", "note");
+      content.append(notice);
+    }
+    if (project.gallery?.length) {
+      let slide = 0;
+      const gallery = node("figure", "container project-gallery");
+      const open = node("button", "gallery-open");
+      open.type = "button";
+      open.setAttribute("aria-label", labels["gallery.enlarge"]);
+      const preview = document.createElement("img");
+      preview.width = 1440;
+      preview.height = 900;
+      preview.loading = "lazy";
+      preview.decoding = "async";
+      const caption = node("figcaption", "");
+      const dialog = node("dialog", "lightbox-dialog");
+      dialog.setAttribute("aria-label", labels["gallery.dialog"]);
+      const toolbar = node("div", "lightbox-toolbar");
+      const position = node("p", "");
+      position.setAttribute("aria-live", "polite");
+      const controls = node("div", "lightbox-controls");
+      const previous = node("button", "lightbox-control", labels["gallery.previous"]);
+      const close = node("button", "lightbox-control", labels["gallery.close"]);
+      const next = node("button", "lightbox-control", labels["gallery.next"]);
+      previous.type = close.type = next.type = "button";
+      const large = document.createElement("img");
+      large.className = "lightbox-image";
+      large.width = 1440;
+      large.height = 900;
+      large.decoding = "async";
+      const largeCaption = node("p", "lightbox-caption");
+      function showSlide(index) {
+        slide = (index + project.gallery.length) % project.gallery.length;
+        const item = project.gallery[slide];
+        preview.src = large.src = item.src;
+        preview.width = large.width = item.width || 1440;
+        preview.height = large.height = item.height || 900;
+        preview.alt = large.alt = item.alt[lang];
+        caption.textContent = item.caption[lang];
+        largeCaption.textContent = item.caption[lang];
+        position.textContent = `${slide + 1} / ${project.gallery.length}`;
+        previous.disabled = next.disabled = project.gallery.length < 2;
+      }
+      showSlide(0);
+      open.append(preview);
+      open.addEventListener("click", () => { dialog.showModal(); close.focus(); });
+      previous.addEventListener("click", () => showSlide(slide - 1));
+      next.addEventListener("click", () => showSlide(slide + 1));
+      close.addEventListener("click", () => dialog.close());
+      dialog.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowLeft" && project.gallery.length > 1) { event.preventDefault(); showSlide(slide - 1); }
+        if (event.key === "ArrowRight" && project.gallery.length > 1) { event.preventDefault(); showSlide(slide + 1); }
+      });
+      controls.append(previous, close, next);
+      toolbar.append(position, controls);
+      dialog.append(toolbar, large, largeCaption);
+      gallery.append(open, caption);
+      content.append(gallery, dialog);
     }
     const layout = node("div", "container detail-grid");
     const main = node("div", "detail-main");
     appendSection(main, labels["project.overview"], project.overview[lang]);
+    const role = node("p", "role-summary");
+    role.append(node("strong", "", labels["project.role"]), document.createTextNode(project.role[lang]));
+    main.append(role);
     appendSection(main, labels["project.problem"], project.problem[lang]);
     appendSection(main, labels["project.solution"], project.solution[lang]);
     appendSection(main, labels["project.capabilities"], "", project.capabilities[lang]);
     appendSection(main, labels["project.value"], project.value[lang]);
-    const back = node("a", "project-back", `← ${labels["project.back"]}`);
+    const back = node("a", "project-back", labels["project.back"]);
     back.href = "index.html";
     main.append(back);
 
     const side = node("aside", "detail-sidebars");
     const stackBox = node("section", "detail-sidebar");
     stackBox.append(node("h2", "", labels["project.architecture"]));
+    stackBox.append(node("p", "architecture-copy", project.architecture[lang]));
     const stack = node("div", "detail-stack");
     project.stack.forEach((item) => stack.append(node("span", "", item)));
     stackBox.append(stack);
@@ -211,7 +333,6 @@
         link.href = item.href;
         link.target = "_blank";
         link.rel = "noopener noreferrer";
-        link.append(node("span", "", "↗"));
         linkBox.append(link);
       });
     } else {

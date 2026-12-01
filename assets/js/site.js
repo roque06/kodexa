@@ -54,6 +54,13 @@
         menuToggle.setAttribute("aria-expanded", "false");
         navigation.classList.remove("is-open");
       }));
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
+          menuToggle.setAttribute("aria-expanded", "false");
+          navigation.classList.remove("is-open");
+          menuToggle.focus();
+        }
+      });
     }
     const year = document.querySelector("[data-year]");
     if (year) year.textContent = String(new Date().getFullYear());
