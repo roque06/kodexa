@@ -219,7 +219,7 @@
     if (!project) return;
     const lang = language();
     const labels = window.portfolioCopy[lang];
-    document.title = `${project.title[lang]} | Roque Adame`;
+    document.title = `${project.title[lang]} | Roque Adame — ${window.portfolioCopy[lang]["identity"]}`;
     const description = document.querySelector('meta[name="description"]');
     const ogTitle = document.querySelector('meta[property="og:title"]');
     const ogDescription = document.querySelector('meta[property="og:description"]');
