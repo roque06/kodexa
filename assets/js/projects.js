@@ -151,6 +151,9 @@
     }
   ];
 
+  const names = {"lca-auto-sale":"LCA Auto Sale", "qa-lab":"QA Lab", "cierre-bancario":"Cierre Bancario QA", "mcp-automation-runner":"MCP Automation Runner", "inventory-management":"Inventory Management System", "carwash-management":"Car Wash Management", "punto-venta-rd":"POS RD"};
+  const diagrams = {"qa-lab":["Projects / scenarios", "TypeScript · Node.js", "Playwright · Appium", "Jira · TestRail"],"cierre-bancario":["Node.js · Express", "Orchestration", "Browser automation", "SQL · execution status"],"mcp-automation-runner":["QA Lab platform", "MCP tasks", "Automation runner", "Jobs · evidence"],"inventory-management":["Java Swing", "Receipts · deliveries", "Stock records", "MySQL"]};
+  projects.forEach(p => {p.title = {en:names[p.id],es:names[p.id]};if(!p.gallery?.length){p.gallery=[{src:`../assets/images/projects/${p.id}-architecture.svg`,width:1200,height:700,alt:{en:`${names[p.id]} architecture diagram`,es:`Diagrama de arquitectura de ${names[p.id]}`},caption:{en:"Architecture diagram · based on the documented implementation",es:"Diagrama de arquitectura · basado en la implementación documentada"}}];}});
   function node(tag, className, text) {
     const el = document.createElement(tag);
     if (className) el.className = className;
@@ -166,7 +169,7 @@
     const lang = language();
     const directory = list.classList.contains("directory-grid");
     list.replaceChildren();
-    projects.forEach((project) => {
+    [...projects].sort((a,b) => ["qa-lab","lca-auto-sale","punto-venta-rd","carwash-management","mcp-automation-runner","inventory-management","cierre-bancario"].indexOf(a.id)-["qa-lab","lca-auto-sale","punto-venta-rd","carwash-management","mcp-automation-runner","inventory-management","cierre-bancario"].indexOf(b.id)).forEach((project, index) => {
       const link = node("a", "project-card");
       link.href = directory ? `${project.id}.html` : `projects/${project.id}.html`;
       link.setAttribute("aria-label", `${project.title[lang]} — ${project.card[lang]}`);
@@ -185,7 +188,8 @@
         thumbnail.decoding = "async";
         link.append(thumbnail);
       }
-      link.append(top, title, description, stack);
+      link.append(top, title, description, stack, node("span", "case-link", lang === "es" ? "Ver caso de estudio ↗" : "View case study ↗"));
+      if(index === 4) { const heading=node("h3", "secondary-projects",lang === "es" ? "Más proyectos" : "More projects"); list.append(heading); }
       list.append(link);
     });
     if (!directory) {
