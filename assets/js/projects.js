@@ -165,12 +165,12 @@
   function language() { return document.documentElement.lang === "es" ? "es" : "en"; }
 
   function renderCards() {
-    const list = document.querySelector("[data-project-list]");
+    document.querySelectorAll("[data-project-list]").forEach(list => {
     if (!list) return;
     const lang = language();
     const directory = list.classList.contains("directory-grid");
     list.replaceChildren();
-    [...projects].sort((a,b) => ["qa-lab","lca-auto-sale","punto-venta-rd","carwash-management","mcp-automation-runner","inventory-management","cierre-bancario"].indexOf(a.id)-["qa-lab","lca-auto-sale","punto-venta-rd","carwash-management","mcp-automation-runner","inventory-management","cierre-bancario"].indexOf(b.id)).forEach((project, index) => {
+    [...projects].filter(p => !list.dataset.projectGroup || (list.dataset.projectGroup === "automation" ? ["qa-lab","mcp-automation-runner","cierre-bancario"].includes(p.id) : !["qa-lab","mcp-automation-runner","cierre-bancario"].includes(p.id))).sort((a,b) => ["qa-lab","mcp-automation-runner","cierre-bancario","lca-auto-sale","punto-venta-rd","carwash-management","inventory-management"].indexOf(a.id)-["qa-lab","mcp-automation-runner","cierre-bancario","lca-auto-sale","punto-venta-rd","carwash-management","inventory-management"].indexOf(b.id)).forEach((project, index) => {
       const link = node("a", "project-card");
       link.href = directory ? `${project.id}.html` : `projects/${project.id}.html`;
       link.setAttribute("aria-label", `${project.title[lang]} — ${project.card[lang]}`);
@@ -190,7 +190,8 @@
         link.append(thumbnail);
       }
       link.append(top, title, description, stack, node("span", "case-link", lang === "es" ? "Ver caso de estudio ↗" : "View case study ↗"));
-      if(index === 4) { const heading=node("h3", "secondary-projects",lang === "es" ? "Más proyectos" : "More projects"); list.append(heading); }
+      if(project.id === "cierre-bancario") list.append(node("h3", "secondary-projects",lang === "es" ? "Automatización de procesos empresariales" : "Business Process Automation"));
+      if(project.id === "qa-lab") link.classList.add("flagship-card");
       list.append(link);
     });
     if (!directory) {
@@ -200,6 +201,7 @@
       all.href = "projects/index.html";
       list.insertAdjacentElement("afterend", all);
     }
+    });
   }
 
   function appendSection(parent, heading, description, items) {
@@ -240,7 +242,7 @@
     const meta = node("div", "project-meta");
     project.stack.slice(0, 4).forEach((item) => meta.append(node("span", "", item)));
     inner.append(breadcrumb, eyebrow, title, summary, meta);
-    if(project.id === "qa-lab") {const flow=node("p","qa-flow",lang === "es" ? "Plataforma: proyectos y escenarios. Ejecución: MCP Automation Runner coordina tareas y evidencia con Playwright y Appium. Integraciones: Jira y TestRail." : "Platform: projects and scenarios. Execution: MCP Automation Runner coordinates tasks and evidence with Playwright and Appium. Integrations: Jira and TestRail."); inner.append(flow);}
+    if(project.id === "qa-lab") {inner.append(node("p","demo-disclaimer",lang === "es" ? "Las capturas muestran un entorno de demostración: organización, grabación, diseño, planificación y resultados. Los servicios e integraciones dependen de la configuración y validación de cada proyecto; estas imágenes no acreditan una ejecución móvil o integración externa en producción." : "Screenshots show a demonstration environment: organization, recording, design, planning and results. Services and integrations depend on project configuration and validation; these images do not establish a production mobile run or external integration."));const flow=node("p","qa-flow",lang === "es" ? "Plataforma: proyectos y escenarios. Ejecución: MCP Automation Runner coordina tareas y evidencia con Playwright y Appium. Integraciones: Jira y TestRail." : "Platform: projects and scenarios. Execution: MCP Automation Runner coordinates tasks and evidence with Playwright and Appium. Integrations: Jira and TestRail."); inner.append(flow);}
     hero.append(inner);
 
     const content = node("section", "project-detail");
