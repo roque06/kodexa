@@ -179,7 +179,7 @@
       if (project.gallery?.[0]) {
         const thumbnail = document.createElement("img");
         thumbnail.className = "project-card-image";
-        thumbnail.src = project.gallery[0].src;
+        thumbnail.src = directory ? project.gallery[0].src : project.gallery[0].src.replace(/^\.\.\//, "");
         thumbnail.alt = project.gallery[0].alt[lang];
         thumbnail.loading = "lazy";
         thumbnail.decoding = "async";
@@ -349,3 +349,4 @@
   document.addEventListener("portfolio:language", render);
   window.portfolioProjects = projects;
 })();
+
