@@ -1,6 +1,6 @@
 (function () {
   const copy = {
-    en: {"availability":"Available for freelance projects","showcase.label":"SELECTED WORK / 2026","service.quality":"◈ 01 / QUALITY", "service.product":"⌘ 02 / PRODUCT", "service.automation":"↗ 03 / AUTOMATION", "stack.label":"TECHNOLOGY STACK", "stack.title":"The tools behind the work.","stack.category0":"Quality Engineering","stack.category1":"Frontend","stack.category2":"Backend & Database","stack.category3":"AI & Automation","tech.ai":"AI integrations","tech.api":"API integrations",
+    en: {"portrait.project":"Explore the automation platform ↗","availability":"Available for freelance projects","showcase.label":"SELECTED WORK / 2026","service.quality":"◈ 01 / QUALITY", "service.product":"⌘ 02 / PRODUCT", "service.automation":"↗ 03 / AUTOMATION", "stack.label":"TECHNOLOGY STACK", "stack.title":"The tools behind the work.","stack.category0":"Quality Engineering","stack.category1":"Frontend","stack.category2":"Backend & Database","stack.category3":"AI & Automation","tech.ai":"AI integrations","tech.api":"API integrations",
       skip: "Skip to content", menu: "Open navigation", "nav.label": "Main navigation", "language.label": "Choose language", "brand.home": "Roque Adame — home",
       "nav.about": "About", "nav.experience": "Experience", "nav.services": "Services", "nav.projects": "Projects", "nav.contact": "Contact",
       "hero.eyebrow": "QA AUTOMATION · FULL-STACK · AI & MCP",
@@ -53,7 +53,7 @@
       "directory.title": "Selected projects", "directory.description": "Project details across QA automation, web development, and business process automation.",
       "directory.heading": "A closer look at the work.", "directory.intro": "Each project page focuses on verified functionality, practical engineering decisions, and the technologies behind the implementation."
     },
-    es: {"availability":"Disponible para proyectos freelance","showcase.label":"TRABAJO SELECCIONADO / 2026","service.quality":"◈ 01 / CALIDAD", "service.product":"⌘ 02 / PRODUCTO", "service.automation":"↗ 03 / AUTOMATIZACIÓN", "stack.label":"TECNOLOGÍAS", "stack.title":"Las herramientas detrás del trabajo.","stack.category0":"Ingeniería de calidad","stack.category1":"Frontend","stack.category2":"Backend y bases de datos","stack.category3":"IA y automatización","tech.ai":"Integraciones de IA","tech.api":"Integraciones de API",
+    es: {"portrait.project":"Explora la plataforma de automatización ↗","availability":"Disponible para proyectos freelance","showcase.label":"TRABAJO SELECCIONADO / 2026","service.quality":"◈ 01 / CALIDAD", "service.product":"⌘ 02 / PRODUCTO", "service.automation":"↗ 03 / AUTOMATIZACIÓN", "stack.label":"TECNOLOGÍAS", "stack.title":"Las herramientas detrás del trabajo.","stack.category0":"Ingeniería de calidad","stack.category1":"Frontend","stack.category2":"Backend y bases de datos","stack.category3":"IA y automatización","tech.ai":"Integraciones de IA","tech.api":"Integraciones de API",
       skip: "Saltar al contenido", menu: "Abrir navegación", "nav.label": "Navegación principal", "language.label": "Elegir idioma", "brand.home": "Roque Adame — inicio",
       "nav.about": "Sobre mí", "nav.experience": "Experiencia", "nav.services": "Servicios", "nav.projects": "Proyectos", "nav.contact": "Contacto",
       "hero.eyebrow": "AUTOMATIZACIÓN QA · FULL-STACK · IA Y MCP",

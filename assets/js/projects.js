@@ -239,6 +239,7 @@
     const meta = node("div", "project-meta");
     project.stack.slice(0, 4).forEach((item) => meta.append(node("span", "", item)));
     inner.append(breadcrumb, eyebrow, title, summary, meta);
+    if(project.id === "qa-lab") {const flow=node("p","qa-flow",lang === "es" ? "Plataforma: proyectos y escenarios. Ejecución: MCP Automation Runner coordina tareas y evidencia con Playwright y Appium. Integraciones: Jira y TestRail." : "Platform: projects and scenarios. Execution: MCP Automation Runner coordinates tasks and evidence with Playwright and Appium. Integrations: Jira and TestRail."); inner.append(flow);}
     hero.append(inner);
 
     const content = node("section", "project-detail");
