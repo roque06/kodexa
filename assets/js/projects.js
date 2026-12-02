@@ -349,4 +349,3 @@
   document.addEventListener("portfolio:language", render);
   window.portfolioProjects = projects;
 })();
-
